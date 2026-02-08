@@ -6,3 +6,5 @@ passlib[bcrypt]
 alembic
 asyncpg
 psycopg2-binary
+google-genai
+python-dotenv

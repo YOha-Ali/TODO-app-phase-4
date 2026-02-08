@@ -16,7 +16,7 @@ spec:
     spec:
       containers:
       - name: todo-backend
-        image: todo-backend:v3
+        image: todo-backend:v5
         imagePullPolicy: Never
         ports:
         - containerPort: 8000
@@ -27,6 +27,8 @@ spec:
           value: "HS256"
         - name: DATABASE_URL
           value: "sqlite:////tmp/todo.db"
+        - name: GEMINI_API_KEY
+          value: "AIzaSyB3JLMR_wD0_nne8URgOgz-4iC93JOyc8k"
         volumeMounts:
         - name: db-storage
           mountPath: /tmp

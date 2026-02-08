@@ -4,6 +4,10 @@ from pydantic import BaseModel
 from google import genai  # Latest SDK
 from fastapi.middleware.cors import CORSMiddleware
 from typing import List, Dict, Any
+from dotenv import load_dotenv
+
+# Load environment variables from .env file
+load_dotenv()
 
 app = FastAPI()
 
@@ -17,8 +21,8 @@ app.add_middleware(
 # --- CLIENT SETUP ---
 # Version v1beta naye models ke tools ke liye best hai
 client = genai.Client(
-    api_key="AIzaSyB3JLMR_wD0_nne8URgOgz-4iC93JOyc8k", 
-    http_options={'api_version': 'v1beta'} 
+    api_key=os.getenv("GEMINI_API_KEY"),
+    http_options={'api_version': 'v1beta'}
 )
 
 # In-memory Database

@@ -20,6 +20,7 @@ RUN adduser --system --group --no-create-home appuser
 
 # Copy only necessary files from builder
 COPY --from=builder /usr/local/lib/python3.9/site-packages /usr/local/lib/python3.9/site-packages
+COPY --from=builder /usr/local/bin /usr/local/bin
 COPY --from=builder /app /app
 
 # Switch to non-root user

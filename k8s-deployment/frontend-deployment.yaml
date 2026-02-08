@@ -23,3 +23,5 @@ spec:
         env:
         - name: NEXT_PUBLIC_API_URL
           value: "http://todo-backend:8000/api/v1"
+        - name: NEXT_PUBLIC_CHAT_URL
+          value: "http://todo-backend:8000/chat"

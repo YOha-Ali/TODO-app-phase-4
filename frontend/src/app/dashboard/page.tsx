@@ -55,10 +55,10 @@ export default function Dashboard() {
     setIsTyping(true);
 
     try {
-      const response = await fetch("http://127.0.0.1:8000/chat", {
+      const response = await fetch(process.env.NEXT_PUBLIC_CHAT_URL || "http://127.0.0.1:8000/chat", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ 
+        body: JSON.stringify({
             prompt: userPrompt
             // History removed to match backend
         }),

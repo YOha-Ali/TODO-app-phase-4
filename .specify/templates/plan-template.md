@@ -29,9 +29,13 @@
 
 ## Constitution Check
 
-*GATE: Must pass before Phase 0 research. Re-check after Phase 1 design.*
+*GATE: Must pass before any deployment artifacts are generated.*
 
-[Gates determined based on constitution file]
+- [ ] **IaC Tooling**: Are we using Gordon, kubectl-ai, and kagent for all automation?
+- [ ] **Helm Charts**: Is the deployment structured using Helm charts for both frontend and backend?
+- [ ] **Target Environment**: Is Minikube the designated local deployment target?
+- [ ] **Application Immutability**: Does the plan avoid any changes to the existing application source code?
+- [ ] **Workflow Adherence**: Does the plan follow the Spec → Plan → Tasks → Implementation workflow?
 
 ## Project Structure
 
